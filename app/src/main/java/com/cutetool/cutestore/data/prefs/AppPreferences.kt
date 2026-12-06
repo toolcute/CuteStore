@@ -110,7 +110,7 @@ object AppPreferences {
     val autoCheckInterval = mutableStateOf(AutoCheckInterval.OFF)
     val autoCheckNotify = mutableStateOf(true)
     val lastUpdateCheckTime = mutableStateOf(0L)
-    val showInitialVersion = mutableStateOf(false)
+    val showInitialVersion = mutableStateOf(true)
     val useIconUpdateButton = mutableStateOf(true)
     val showUpdateCountBadge = mutableStateOf(true)
     val updateBadgeShape = mutableStateOf(BadgeShape.COOKIE)
@@ -159,7 +159,7 @@ object AppPreferences {
         }
         autoCheckNotify.value = prefs.getBoolean(KEY_AUTO_CHECK_NOTIFY, true)
         lastUpdateCheckTime.value = prefs.getLong(KEY_LAST_UPDATE_CHECK_TIME, 0L)
-        showInitialVersion.value = prefs.getBoolean(KEY_SHOW_INITIAL_VERSION, false)
+        showInitialVersion.value = prefs.getBoolean(KEY_SHOW_INITIAL_VERSION, true)
         useIconUpdateButton.value = prefs.getBoolean(KEY_USE_ICON_UPDATE_BUTTON, true)
         showUpdateCountBadge.value = prefs.getBoolean(KEY_SHOW_UPDATE_COUNT_BADGE, true)
         val savedBadgeShape = prefs.getString(KEY_UPDATE_BADGE_SHAPE, BadgeShape.COOKIE.name) ?: BadgeShape.COOKIE.name

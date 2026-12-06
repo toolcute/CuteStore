@@ -94,9 +94,9 @@ fun ProfileScreen(
     val uiState by viewModel.uiState.collectAsState()
     val appVersionName = remember {
         try {
-            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.0.3"
+            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.2"
         } catch (e: Exception) {
-            "1.0.3"
+            "1.2"
         }
     }
     val packageTrigger by installer.packageUpdateTrigger.collectAsState()
@@ -534,7 +534,7 @@ fun ProfileScreen(
                                 fontWeight = FontWeight.SemiBold
                             )
                             Text(
-                                text = "Тема оформления, о разработчике",
+                                text = "Тема оформления, установка и источники",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -942,9 +942,9 @@ fun UpdatesScreen(
     val context = LocalContext.current
     val appVersionName = remember {
         try {
-            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.0.3"
+            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "1.2"
         } catch (e: Exception) {
-            "1.0.3"
+            "1.2"
         }
     }
 
