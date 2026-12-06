@@ -24,6 +24,9 @@ class CuteStoreApp : Application(), SingletonImageLoader.Factory {
     lateinit var okHttpClient: OkHttpClient
         private set
 
+    lateinit var standardClient: OkHttpClient
+        private set
+
     lateinit var apiService: RuStoreApiService
         private set
 
@@ -43,6 +46,7 @@ class CuteStoreApp : Application(), SingletonImageLoader.Factory {
 
         okHttpClient = NetworkClientProvider.createRuStoreClient(this)
         val standardClient = NetworkClientProvider.createStandardClient()
+        this.standardClient = standardClient
         apiService = RuStoreApiService(okHttpClient)
         appInstaller = AppInstaller(this, okHttpClient)
         selfUpdateManager = SelfUpdateManager(this, standardClient, appInstaller)
@@ -59,7 +63,7 @@ class CuteStoreApp : Application(), SingletonImageLoader.Factory {
             .components {
                 add(
                     OkHttpNetworkFetcherFactory(
-                        callFactory = { okHttpClient }
+                        callFactory = { standardClient }
                     )
                 )
             }
