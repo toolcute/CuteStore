@@ -1,0 +1,77 @@
+{
+  "source": "CuteTool",
+  "apps": [
+    {
+      "packageName": "com.toolcute.swemory",
+      "name": "Swemory",
+      "developer": "CuteTool",
+      "source": "CuteTool",
+      "summary": "Тёплая социальная сеть для фотографий, которые хочется помнить",
+      "description": "Swemory превращает повседневные моменты в маленькие квадратные воспоминания с настроением. Личные воспоминания хранятся на телефоне, а делиться можно только тем, что вы выбрали. Внутри — лента, реакции, комментарии, карта воспоминаний и милый спутник Кикимора. Без рекламы и бесконечной алгоритмической ленты.",
+      "iconUrl": "https://raw.githubusercontent.com/toolcute/Swemory/master/docs/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/toolcute/Swemory/master/docs/screens.png"
+      ],
+      "versionName": "1.5",
+      "versionCode": 24,
+      "downloadUrl": "https://github.com/toolcute/Swemory/releases/download/v1.5/Swemory-1.5.apk",
+      "externalUrl": "https://github.com/toolcute/Swemory",
+      "repoUrl": "https://github.com/toolcute/Swemory",
+      "categories": [
+        "Социальные сети",
+        "Фото"
+      ],
+      "sizeBytes": 14785678,
+      "rating": null,
+      "license": "Open Source",
+      "isOpenSource": true
+    },
+    {
+      "packageName": "com.cutetool.mestyachkovoe",
+      "name": "Местячковое",
+      "developer": "CuteTool",
+      "source": "CuteTool",
+      "summary": "Региональные новости и события вашего округа без инфошума",
+      "description": "Местячковое — спокойная лента локальных новостей, событий и происшествий вашего округа, области или края. Только то, что происходит рядом, без чужих регионов и лишнего информационного шума.",
+      "iconUrl": "https://raw.githubusercontent.com/toolcute/mestyachkovoe/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "screenshots": [],
+      "versionName": "1.22",
+      "versionCode": 122,
+      "downloadUrl": "https://github.com/toolcute/mestyachkovoe/releases/download/v1.22/Mestyachkovoe.apk",
+      "externalUrl": "https://github.com/toolcute/mestyachkovoe",
+      "repoUrl": "https://github.com/toolcute/mestyachkovoe",
+      "categories": [
+        "Новости"
+      ],
+      "sizeBytes": 12617489,
+      "rating": null,
+      "license": "Open Source",
+      "isOpenSource": true
+    },
+    {
+      "packageName": "dev.ragnarok.fenrir",
+      "name": "VistaK",
+      "developer": "CuteTool",
+      "source": "CuteTool",
+      "summary": "Уютный клиент ВКонтакте с милым дизайном и без рекламы",
+      "description": "VistaK — аккуратный клиент ВКонтакте с мягким дизайном, поддержкой нескольких аккаунтов и без навязчивой рекламы. Музыка, сообщения, фотографии и лента — в одном спокойном интерфейсе.",
+      "iconUrl": "https://raw.githubusercontent.com/toolcute/VistaK/main/app_fenrir/src/main/res/drawable-nodpi/ic_vistak_icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/toolcute/VistaK/main/Screen.jpg",
+        "https://raw.githubusercontent.com/toolcute/VistaK/main/FileGallery.jpg"
+      ],
+      "versionName": "1.6",
+      "versionCode": 1006,
+      "downloadUrl": "https://github.com/toolcute/VistaK/releases/download/v1.6/VistaK-1.6.apk",
+      "externalUrl": "https://github.com/toolcute/VistaK",
+      "repoUrl": "https://github.com/toolcute/VistaK",
+      "categories": [
+        "Социальные сети"
+      ],
+      "sizeBytes": 24155444,
+      "rating": null,
+      "license": "Open Source",
+      "isOpenSource": true
+    }
+  ]
+}
