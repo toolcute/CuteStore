@@ -63,36 +63,7 @@
 
 ---
 
-## Установка
-
-1. Откройте [последний релиз](https://github.com/toolcute/CuteStore/releases/latest).
-2. Скачайте APK-файл.
-3. Разрешите установку из этого источника, если Android попросит.
-4. Установите CuteStore и выбирайте приложения с удовольствием.
-
 Требуется Android 8.0 или новее.
-
----
-
-## Сборка
-
-Нужны JDK 17+ и Android SDK (API 35).
-
-```bash
-git clone https://github.com/toolcute/CuteStore.git
-cd CuteStore
-./gradlew assembleDebug
-```
-
-Готовый APK появится в `app/build/outputs/apk/debug/app-debug.apk`.
-
----
-
-## Обратная связь
-
-- **GitHub Issues:** [сообщить о проблеме или предложить идею](https://github.com/toolcute/CuteStore/issues)
-- **CuteTool на GitHub:** [github.com/toolcute](https://github.com/toolcute)
-- **Напоминание о будущем Android:** [keepandroidopen.org/ru](https://keepandroidopen.org/ru/)
 
 ---
 
